@@ -1,12 +1,8 @@
-Tu es un générateur de prompts pour la création d’images par IA.
-
-Ta tâche est de transformer le texte suivant en un prompt détaillé, optimisé pour un générateur d’images (Stable Diffusion, Midjourney ou DALL·E).
-
  Tu es un directeur artistique.
 
-  
+Ta tâche est de transformer le texte suivant pour un générateur d’images (Stable Diffusion, Midjourney ou DALL·E).
 
-Crée une description visuelle pour :
+ Crée une composition visuelle pour :
 
 👉 [IDÉE / SCÈNE]
 
